@@ -1,0 +1,11 @@
+# Бинарники
+webcrawler
+webcrawler.exe
+
+# IDE
+.vscode/
+.idea/
+
+# ОС
+.DS_Store
+Thumbs.db
